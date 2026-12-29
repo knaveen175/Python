@@ -1,0 +1,17 @@
+"""
+Assignment -> 14
+Topic -> Match
+05  ||  Write a python script to take a string from the user. If the string is a part of "mysirg" then print "One", if the string is a part of "education" then print "Two" and if the string is a part of "services" then print "Three".
+
+"""
+
+a = input("Enter a string: ")
+match a:
+    case a if a in 'mysirg':
+        print("One")
+    case a if a in 'education':
+        print("Two")
+    case a if a in 'services':
+        print("Three")
+    case _:
+        print("Invalid")
